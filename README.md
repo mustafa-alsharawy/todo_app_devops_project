@@ -37,8 +37,7 @@ End-to-end DevOps project for a Node.js Todo application, demonstrating infrastr
 │
 └── README.md
 
-yaml
-Copy code
+
 
 ---
 
